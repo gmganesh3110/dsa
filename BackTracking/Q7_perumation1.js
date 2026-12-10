@@ -21,4 +21,4 @@ var permute = function (nums) {
 };
 
 // Time Complexity O(n)
-// Space Complexity O(n)
+// Space Complexity O(nxn!)
